@@ -1,5 +1,13 @@
 [
   {
+    "date": "2026-11-12",
+    "title": "KuaiRecV2",
+    "description": "在线学习/持续学习 benchmark",
+    "paperUrl": "http://arxiv.org/abs/2611.16795",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261130145901.png",
+    "importance": "novel"
+  },
+  {
     "date": "2026-06-20",
     "title": "SPRINT",
     "description": "流行度偏差会导致推荐系统模型的谱坍缩问题并因此难以 Scale",
