@@ -104,6 +104,14 @@
     "importance": "emmm"
   },
   {
+    "date": "2025-09-25",
+    "title": "FORGE",
+    "description": "https://arxiv.org/abs/2509.20904",
+    "paperUrl": "生成式推荐 benchmark (淘宝) & 两个 SID 质量评估指标",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261202125720.png",
+    "importance": "emmm"
+  },
+  {
     "date": "2025-08-23",
     "title": "DECOR",
     "description": "Tokenizer 中多源信息融合问题",
