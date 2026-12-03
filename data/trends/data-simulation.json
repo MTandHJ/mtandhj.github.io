@@ -56,6 +56,14 @@
     "importance": "novel"
   },
   {
+    "date": "2022-08-01",
+    "title": "What Can Transformers Learn In-Context? A Case Study of Simple Function Classes",
+    "description": "合成数据对训练可以让 Transformer 成为 few-shot 函数逼近器",
+    "paperUrl": "https://arxiv.org/abs/2208.01066",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261201173905.png",
+    "importance": "novel"
+  },
+  {
     "date": "2022-07-01",
     "title": "TabPFN",
     "description": "PFN 在 Tabular data 上的 scale 效应",
