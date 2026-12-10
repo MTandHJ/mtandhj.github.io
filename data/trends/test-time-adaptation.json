@@ -1,0 +1,138 @@
+[
+  {
+    "date": "2026-11-26",
+    "title": "WeightRec",
+    "description": "推荐场景下利用 LLM 诊断模型并编写可重算的参数编辑程序",
+    "paperUrl": "/posts/weightrec/",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261201151532.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2024-03-27",
+    "title": "TDA",
+    "description": "利用动态正负缓存调整 CLIP 的分类分数, 实现无需反向传播的测试时适应",
+    "paperUrl": "http://arxiv.org/abs/2403.18293",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261130174046.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2023-02-24",
+    "title": "SAR",
+    "description": "TTT 时移除高熵 & 高梯度 的不可置信测试样本",
+    "paperUrl": "http://arxiv.org/abs/2302.12400",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261130162255.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2022-12-15",
+    "title": "Transformers learn in-context by gradient descent",
+    "description": "ICL: 证明特殊情况下前向传播等价于梯度下降更新",
+    "paperUrl": "https://arxiv.org/abs/2212.07677",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261209105745.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2022-12-10",
+    "title": "Why Can GPT Learn In-Context? Language Models Secretly Perform Gradient Descent as Meta-Optimizers",
+    "description": "ICL: 提出 Transformer 作为 meta-optimizer 的猜想",
+    "paperUrl": "/posts/icl-meta-optimizer/",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261210180405.png",
+    "importance": "novel"
+  },
+  {
+    "date": "2022-09-15",
+    "title": "TPT",
+    "description": "利用 Prompt Tuning 实现领域适配 (TTT 自监督损失和 MEMO 一致)",
+    "paperUrl": "http://arxiv.org/abs/2209.07511",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261113203505.png",
+    "importance": "novel"
+  },
+  {
+    "date": "2022-09-15",
+    "title": "TTT-MAE",
+    "description": "利用 Masked Autoencoders (MAE) 作为 TTT 的自监督损失",
+    "paperUrl": "http://arxiv.org/abs/2209.07522",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261113175429.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2022-08-01",
+    "title": "What Can Transformers Learn In-Context? A Case Study of Simple Function Classes",
+    "description": "合成数据对训练可以让 Transformer 成为 few-shot 函数逼近器",
+    "paperUrl": "https://arxiv.org/abs/2208.01066",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261201173905.png",
+    "importance": "novel"
+  },
+  {
+    "date": "2022-05-25",
+    "title": "CoTTA",
+    "description": "连续 TTT: 伪标签构造 & 权重恢复机制 (这个还挺有意思, 一种特殊的 Dropout)",
+    "paperUrl": "http://arxiv.org/abs/2203.13591",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261113150424.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2022-04-06",
+    "title": "EATA",
+    "description": "有选择性地 Adaptation 以提升效率 (问题尚可)",
+    "paperUrl": "http://arxiv.org/abs/2204.02610",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261113161312.png",
+    "importance": "novel"
+  },
+  {
+    "date": "2021-11-09",
+    "title": "TTT++",
+    "description": "强调特征分布的对齐",
+    "paperUrl": "https://proceedings.neurips.cc/paper/2021/hash/b618c3210e934362ac261db280128c22-Abstract.html",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261113150236.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2021-11-03",
+    "title": "An Explanation of In-context Learning as Implicit Bayesian Inference",
+    "description": "理论证明 ICL 和贝叶斯推断的关系",
+    "paperUrl": "https://arxiv.org/abs/2111.02080",
+    "imageUrl": "",
+    "importance": "novel"
+  },
+  {
+    "date": "2021-10-18",
+    "title": "MEMO",
+    "description": "通过最小化图增强变换后的边际分布熵实现 TTT (和 Tent 所见略同)",
+    "paperUrl": "http://arxiv.org/abs/2110.09506",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261113165943.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2020-06-18",
+    "title": "Tent",
+    "description": "通过最小化 Entory 实现 TTT 且只优化 Batch Normalization",
+    "paperUrl": "http://arxiv.org/abs/2006.10726",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261113104420.png",
+    "importance": "emmm"
+  },
+  {
+    "date": "2020-05-28",
+    "title": "GPT3",
+    "description": "GPT3: In-Context Learning 奠基之作",
+    "paperUrl": "https://arxiv.org/abs/2005.14165",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261130181213.png",
+    "importance": "seminal"
+  },
+  {
+    "date": "2019-09-29",
+    "title": "TTT",
+    "description": "利用测试样本的自监督信号更新共享特征, 适应未知的分布变化",
+    "paperUrl": "/posts/ttt/",
+    "imageUrl": "",
+    "importance": "seminal"
+  },
+  {
+    "date": "2016-05-15",
+    "title": "AdaBN",
+    "description": "利用自适应 Batch Normalization 适配分布偏移",
+    "paperUrl": "https://arxiv.org/abs/1603.04779",
+    "imageUrl": "https://raw.githubusercontent.com/MTandHJ/blog_source/master/images/20261112113325.png",
+    "importance": "emmm"
+  }
+]
